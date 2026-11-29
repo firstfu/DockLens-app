@@ -16653,7 +16653,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agora · faltam %@"
+            "value": "Agora · %@ para terminar"
           }
         },
         "pt-PT": {
